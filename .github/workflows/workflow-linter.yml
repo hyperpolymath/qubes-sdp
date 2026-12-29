@@ -35,7 +35,7 @@ jobs:
       - name: Checkout standards for the shared check scripts
         uses: actions/checkout@v7.0.1
         with:
-          repository: hyperpolymath/standards
+          repository: metadatastician/standards
           ref: a9a3281d620bdd195369c9a6f0bc1d661910965a
           path: .standards-checkout
           # Directory form, non-cone: the same shape five green jobs in
