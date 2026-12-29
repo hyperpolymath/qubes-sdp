@@ -46,7 +46,7 @@ jobs:
     # gate into its own `Actions lockfile verify` job, staging both scripts
     # from the pinned checkout instead of assuming the caller has them, and
     # made a present lockfile sufficient on its own.
-    uses: hyperpolymath/standards/.github/workflows/governance-reusable.yml@a9a3281d620bdd195369c9a6f0bc1d661910965a
+    uses: metadatastician/standards/.github/workflows/governance-reusable.yml@de59a42e2b9ab1ea69209663a09117c4f51dfb70
     permissions:
       actions: read
       contents: read
